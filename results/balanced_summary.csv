@@ -1,0 +1,4 @@
+"CoreType","Reference","MedianBalanced","LowerBalanced","UpperBalanced","MedianRecovery","MedianJaccard"
+"FHNY Specific",52,54,50,57,0.980769230769231,0.927272727272727
+"LMDC Specific",4,3,0,7,0.75,0.6
+"Shared Core",7,6,3,9,0.857142857142857,0.75
